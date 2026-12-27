@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25429864",
+  "concept_doi": "10.5281/zenodo.25427942",
+  "base_archive_sha256": "09f6ca305efd2996e13a0adcf13e4ddf2f17b2edad5b60fee735548947372196",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 38,
+      "unit": "038R04",
+      "start": 36,
+      "end": 37,
+      "before": "艸",
+      "after": "州",
+      "decision": "採用",
+      "reason": "石下有三縱附點，見州形。",
+      "source_image_sha256": "7b70b29581760d581837c11c71dc20065b628e57858e6239a88a016a94b67bac",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300054994/v4/CBUL/CBUL-10608/CBUL-10608-00037.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3580,
+        775,
+        3774,
+        3027
+      ],
+      "bbox_image_sha256": "7b70b29581760d581837c11c71dc20065b628e57858e6239a88a016a94b67bac"
+    }
+  ]
+}
